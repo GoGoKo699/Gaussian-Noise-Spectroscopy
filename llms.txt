@@ -1,0 +1,8 @@
+# The shortest useful observation time for a general noise spectrum
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. The spectrum is any probability measure on frequencies from zero to one. One bounded sensor coupling samples the classical field. A time horizon of order √N reaches the statistical floor. The construction allows ideal control and an expensive finite classical search.
+- science/time-register.md develops the remaining proof. Coherent time sampling and removal of phase distortion.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
